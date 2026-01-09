@@ -1,0 +1,709 @@
+{
+  "timestamp": "2026-01-09T10:58:23.907586",
+  "mean_f1": 0.8381187266111374,
+  "num_queries": 100,
+  "scores": [
+    0.8457907438278198,
+    0.8170296549797058,
+    0.8690991997718811,
+    0.8142184615135193,
+    0.8788663148880005,
+    0.8182868361473083,
+    0.8372976779937744,
+    0.8426010012626648,
+    0.8835598826408386,
+    0.8492488861083984,
+    0.8507571816444397,
+    0.8798643946647644,
+    0.893600583076477,
+    0.870865523815155,
+    0.7887928485870361,
+    0.806148886680603,
+    0.8628411889076233,
+    0.832180917263031,
+    0.8279033303260803,
+    0.8570030331611633,
+    0.8526399731636047,
+    0.8744783997535706,
+    0.8303089737892151,
+    0.8656872510910034,
+    0.8321062326431274,
+    0.8130645155906677,
+    0.7900205254554749,
+    0.7684707641601562,
+    0.8633137345314026,
+    0.8767036199569702,
+    0.8308767080307007,
+    0.8506203889846802,
+    0.8684110045433044,
+    0.8237966299057007,
+    0.8340453505516052,
+    0.8560618758201599,
+    0.8559914231300354,
+    0.9561278223991394,
+    0.8170400261878967,
+    0.9039974808692932,
+    0.873115599155426,
+    0.838062584400177,
+    0.8897771239280701,
+    0.8296377062797546,
+    0.8217765092849731,
+    0.8363773226737976,
+    0.8286295533180237,
+    0.8199408650398254,
+    0.9210389852523804,
+    0.8452655076980591,
+    0.8829953074455261,
+    0.792826235294342,
+    0.8450666069984436,
+    0.8489876389503479,
+    0.8703065514564514,
+    0.7993361949920654,
+    0.8834583163261414,
+    0.806775689125061,
+    0.7895717024803162,
+    0.8426068425178528,
+    0.7804579138755798,
+    0.7250295877456665,
+    0.8562417030334473,
+    0.823354184627533,
+    0.8714087009429932,
+    0.8862667083740234,
+    0.8044958114624023,
+    0.7701999545097351,
+    0.8691616058349609,
+    0.7917220592498779,
+    0.8339405655860901,
+    0.8084571957588196,
+    0.8042107820510864,
+    0.813520073890686,
+    0.8072361946105957,
+    0.8530588150024414,
+    0.8578744530677795,
+    0.8422999978065491,
+    0.8930553793907166,
+    0.8824500441551208,
+    0.9160258173942566,
+    0.7920645475387573,
+    0.7800793647766113,
+    0.7984883785247803,
+    0.8655453324317932,
+    0.8141764402389526,
+    0.7936258316040039,
+    0.8031917810440063,
+    0.796701967716217,
+    0.7954456210136414,
+    0.8346791863441467,
+    0.8167688846588135,
+    0.7806282043457031,
+    0.7799540758132935,
+    0.8830136656761169,
+    0.8453085422515869,
+    0.8291182518005371,
+    0.8702859282493591,
+    0.8567125201225281,
+    0.8303444981575012
+  ],
+  "details": [
+    {
+      "query_id": "6ca4da60-a74c-45cb-b41c-c5fac380b7b9",
+      "f1": 0.8457907438278198,
+      "predicted": "L'objectif de gestion du FCP (Fonds pour la Croissance) est de surperformer l'indice ICE BofA Euro Corporate (ER00 Index) sur une durée de placement r...",
+      "expected": "La recherche d'une performance sur la durée de placement recommandée supérieure à 5 ans par un placement sur les marchés financiers actions internatio..."
+    },
+    {
+      "query_id": "0be2c984-debb-4c78-96f9-754dce277409",
+      "f1": 0.8170296549797058,
+      "predicted": "Sur la base des documents fournis, voici les critères principaux pris en compte dans les décisions d'investissement du Fonds Comptable Privé (FCP) :\n\n...",
+      "expected": "Les critères financiers et extra-financiers, notamment les critères de responsabilité environnementale, sociale et de gouvernance de l'entreprise (ESG..."
+    },
+    {
+      "query_id": "3859c017-ac8e-41bd-971f-d5d5e375b97e",
+      "f1": 0.8690991997718811,
+      "predicted": "La prise en compte des critères ESG dans la sélection de titres du FCP vise à évaluer la capacité des entreprises à transformer les enjeux du développ...",
+      "expected": "Evaluer la capacité des entreprises à transformer les enjeux du développement durable en vecteurs de performance."
+    },
+    {
+      "query_id": "8a72a582-d7bf-44ad-84d5-fc3e4b8b8262",
+      "f1": 0.8142184615135193,
+      "predicted": "En fonction des documents fournis, il semble que l'investissement utilisant un mandataire approprié est soumis à plusieurs scénarios :\n\n1. Scénario fa...",
+      "expected": "Scénario favorable, scénario intermédiaire, scénario défavorable"
+    },
+    {
+      "query_id": "e943d006-d450-4c3c-897a-4ca810a92dde",
+      "f1": 0.8788663148880005,
+      "predicted": "Pour répondre à votre question, je vais analyser les documents fournis et identifier les dates associées à chaque scénario pour un investissement util...",
+      "expected": "Scénario favorable : entre le 31/10/2016 et le 29/10/2021, Scénario intermédiaire : entre le 30/04/2014 et le 30/04/2019, Scénario défavorable : entre..."
+    },
+    {
+      "query_id": "50b2e2bd-f828-4e0b-8791-2c759175a31a",
+      "f1": 0.8182868361473083,
+      "predicted": "Selon les documents fournis, si Amundi Luxembourg S.A. n'est pas en mesure d'effectuer les versements, le Compartiment ne serait pas responsable en ca...",
+      "expected": "Un pool d’actifs distinct est investi et maintenu pour chaque Compartiment d’Amundi Index Solutions. L’actif et le passif du Compartiment sont"
+    },
+    {
+      "query_id": "f7164f92-8902-4b51-a1a8-2ba0a7d4db46",
+      "f1": 0.8372976779937744,
+      "predicted": "Selon les documents fournis, les coûts accessoires prélevés sous certaines conditions spécifiques sont les suivants :\n\n* Marché secondaire : \n  + Frai...",
+      "expected": "Aucun coût accessoire n'est prélevé sous certaines conditions spécifiques."
+    },
+    {
+      "query_id": "14582071-d6eb-410d-a531-d567e776f098",
+      "f1": 0.8426010012626648,
+      "predicted": "Il n'y a pas de commission liée aux résultats pour ce produit. Les frais de transaction sont également nuls, car la société de gestion ne facture pas ...",
+      "expected": "Aucune commission liée aux résultats n'existe pour ce produit, le montant est de 0,00 USD."
+    },
+    {
+      "query_id": "9b61739e-cc02-41a4-9c5c-94b8ae3d9787",
+      "f1": 0.8835598826408386,
+      "predicted": "Je vais vous fournir des informations précises basées sur les documents fournis.\n\n**Achat et vente d'actions du Compartiment**\n\n* Les investisseurs qu...",
+      "expected": "Les investisseurs qui ne sont pas des Participants autorisés pourront généralement acheter ou vendre des actions sur le marché secondaire. Ils paieron..."
+    },
+    {
+      "query_id": "10340a1a-8fed-4a8b-bebb-d1fea622f872",
+      "f1": 0.8492488861083984,
+      "predicted": "Selon les documents fournis, il n'est pas possible d'identifier un niveau spécifique de Tracking Error (erreur de suivi) dans les conditions normales ...",
+      "expected": "Le niveau anticipé de Tracking Error dans des conditions normales de marché est indiqué dans le prospectus du Fonds."
+    },
+    {
+      "query_id": "a62599e9-7b0c-4704-87a9-5fe147f9952e",
+      "f1": 0.8507571816444397,
+      "predicted": "L'objectif commun de ces cinq Compartiments est de répliquer la performance d'un indice spécifique, en minimisant l'écart de suivi entre la valeur net...",
+      "expected": "Le Compartiment a pour objectif de répliquer la performance de l’Indice MSCI World SRI Filtered PAB."
+    },
+    {
+      "query_id": "f285adde-aad7-42e8-afb8-513208c87885",
+      "f1": 0.8798643946647644,
+      "predicted": "Selon les documents fournis, le niveau d'écart de suivi visé entre le Compartiment et son Indice est de 1 %. Cela signifie que le Compartiment vise à ...",
+      "expected": "Le niveau d’écart de suivi du Compartiment et de son Indice ne dépassera normalement pas 1%."
+    },
+    {
+      "query_id": "6f6d7faa-db1e-42d6-bfec-11c62478d407",
+      "f1": 0.893600583076477,
+      "predicted": "Le fait que l'Indice est un indice de rendement total net signifie que les dividendes nets d’impôt payés par les composants de l’indice sont inclus da...",
+      "expected": "Cela signifie que les dividendes nets d’impôt payés par les composants de l’indice sont inclus dans le rendement de l’Indice."
+    },
+    {
+      "query_id": "34930d3c-c121-487f-aa2a-d94d8dcf5d43",
+      "f1": 0.870865523815155,
+      "predicted": "L'objectif commun de ces cinq Compartiments est de répliquer la performance d'un indice spécifique, en minimisant l'écart de suivi entre la valeur net...",
+      "expected": "Répliquer la performance de l’Indice MSCI Emerging Markets et minimiser l’écart de suivi entre la valeur nette des actifs du Compartiment et la perfor..."
+    },
+    {
+      "query_id": "a978308c-5d6b-4be1-aad8-2e39115397aa",
+      "f1": 0.7887928485870361,
+      "predicted": "Selon les documents fournis, le niveau d'écart de suivi visé entre le Compartiment et son indice est de 1 %. Cela signifie que le Compartiment vise à ...",
+      "expected": "Normalement pas plus de 1%."
+    },
+    {
+      "query_id": "cb31516e-b0c8-429d-919f-1a38e11e69e7",
+      "f1": 0.806148886680603,
+      "predicted": "Selon les documents fournis, les 23 pays émergents représentés par l'Indice MSCI Emerging Markets sont :\n\n* Il n'est pas explicitement mentionné dans ...",
+      "expected": "23 pays émergents."
+    },
+    {
+      "query_id": "c1099201-2fb2-4108-bb03-e08216fd065a",
+      "f1": 0.8628411889076233,
+      "predicted": "Selon les documents fournis, le profil de risque et de rendement d'une Catégorie d'Actions est reflété par une échelle numérique qui indique la volati...",
+      "expected": "Une échelle numérique où 1 - 2 indique une volatilité historique basse, 3 - 5 une volatilité moyenne et 6 - 7 une volatilité élevée."
+    },
+    {
+      "query_id": "6c4626e7-6fe7-4e03-82e9-6d7e26271d62",
+      "f1": 0.832180917263031,
+      "predicted": "Je vais essayer de comprendre la catégorie de risque indiquée dans le document et t'expliquer ce qu'elle signifie.\n\nLa catégorie de risque est une éch...",
+      "expected": "Elle n'est pas garantie et peut évoluer au fil du temps, la catégorie la plus faible ne correspond pas à un investissement 'sans risque'."
+    },
+    {
+      "query_id": "4f1177ca-4285-45ba-910c-9453d5cc385a",
+      "f1": 0.8279033303260803,
+      "predicted": "La principale mise en garde concernant la valeur de l'investissement selon les documents fournis est la suivante :\n\n**Risque de perte de capital**\n\nTo...",
+      "expected": "La valeur de l'investissement peut évoluer à la baisse comme à la hausse et il est possible de ne pas récupérer l'intégralité des montants investis au..."
+    },
+    {
+      "query_id": "dec5106a-95fd-4e94-a671-5521d5a4cd48",
+      "f1": 0.8570030331611633,
+      "predicted": "Selon les documents fournis, les investisseurs peuvent trouver le prospectus, les statuts, les documents d'informations clés pour l'investisseur, les ...",
+      "expected": "Sur le site Internet www.amundi.fr ou en demandant une copie au siège social de la Société de gestion."
+    },
+    {
+      "query_id": "5d1dc77c-3f08-45bf-8c7a-b591b5f1c666",
+      "f1": 0.8526399731636047,
+      "predicted": "Selon le document [1], les investisseurs doivent effectuer une demande de rachat avant 14 h 00, heure de Luxembourg, le jour d'évaluation. C'est-à-dir...",
+      "expected": "Avant 06:30 PM France heure au plus tard un (1) Jour ouvrable avant le Jour d'évaluation."
+    },
+    {
+      "query_id": "9285e5ee-3506-4e17-95b5-e12311c48c4f",
+      "f1": 0.8744783997535706,
+      "predicted": "Selon les documents fournis, les autres informations disponibles pour les investisseurs en plus du prospectus et des statuts incluent :\n\n* Les documen...",
+      "expected": "Les avis aux investisseurs, les rapports financiers et d'autres documents d'information relatifs au compartiment, y compris les diverses politiques pu..."
+    },
+    {
+      "query_id": "bbd3953c-50ce-4079-a739-feca8978a9b3",
+      "f1": 0.8303089737892151,
+      "predicted": "En fonction des documents fournis, il semble que les instructions pour formuler une réclamation sont les mêmes pour toutes les sociétés de gestion men...",
+      "expected": "Vous pouvez appeler la hotline dédiée aux réclamations, envoyer un courrier à Amundi Ireland Limited ou envoyer un e-mail à AILComplaints@amundi.com e..."
+    },
+    {
+      "query_id": "4966c60c-9977-4838-9210-84b1729ea995",
+      "f1": 0.8656872510910034,
+      "predicted": "Selon le document [1], vous pouvez consulter les scénarios de performance précédents mis à jour chaque mois sur le site web de la Société Générale Ges...",
+      "expected": "Vous pouvez consulter les scénarios de performance précédents mis à jour chaque mois sur www.amundi.ie."
+    },
+    {
+      "query_id": "316db63c-0555-4ccd-b343-38020c1a75f1",
+      "f1": 0.8321062326431274,
+      "predicted": "Selon le document [1], [2] et [5], il est indiqué que dans le cas d'une réclamation, vous devez :\n\n* Vous rapprocher de la société de gestion (SG 29 H...",
+      "expected": "Dans le cas d'une réclamation, vous devez indiquer clairement vos coordonnées (nom, adresse, numéro de téléphone ou adresse e-mail) et fournir une brè..."
+    },
+    {
+      "query_id": "ccd3ccd4-4387-4e29-a9d3-0eb71a033edf",
+      "f1": 0.8130645155906677,
+      "predicted": "Pour obtenir un exemplaire papier de la politique de rémunération d'un fonds, vous pouvez suivre les étapes suivantes :\n\n1. Vérifiez si le fonds a une...",
+      "expected": "Sur demande écrite auprès de la Société de gestion."
+    },
+    {
+      "query_id": "8925a328-814b-47df-a5c1-05dfcb0e8cae",
+      "f1": 0.7900205254554749,
+      "predicted": "Selon les documents fournis, il est mentionné que l'exemplaire papier de la politique de rémunération est disponible gratuitement sur demande auprès d...",
+      "expected": "Dans le contenu de la page."
+    },
+    {
+      "query_id": "57619d9f-4c1a-44ec-ad19-3b9582c0acb2",
+      "f1": 0.7684707641601562,
+      "predicted": "La source du document mentionné dans le contenu de la page est :\n\n* Le site Internet : www.societegeneralegestion.fr (pour les informations sur les fo...",
+      "expected": "DIC/Swisslife.pdf"
+    },
+    {
+      "query_id": "2e0d0e04-d029-4d7b-9b95-c22cc0846ada",
+      "f1": 0.8633137345314026,
+      "predicted": "Selon les documents fournis, il n'est pas explicitement précisé qui informera les investisseurs au sujet des coûts et de leur incidence sur l'investis...",
+      "expected": "Personne ne vous informera au sujet de ces coûts et vous montrera l’incidence de ces coûts sur votre investissement."
+    },
+    {
+      "query_id": "bea4f810-f2ac-4fe5-9be0-d5eb1b385682",
+      "f1": 0.8767036199569702,
+      "predicted": "Selon les documents fournis, les montants prélevés sur l'investissement pour couvrir les différents types de coûts dépendent du montant que vous inves...",
+      "expected": "Les montants prélevés dépendent du montant investi et du temps pendant lequel vous détenez le produit."
+    },
+    {
+      "query_id": "178b1bb8-5571-4acc-8615-90a4e6e0c43f",
+      "f1": 0.8308767080307007,
+      "predicted": "Les hypothèses faites concernant le rendement annuel dans cet exemple sont les suivantes :\n\n* Les rendements annuels moyens présentés sont basés sur d...",
+      "expected": "Pour la première année, le rendement annuel est de 0 %. Pour les autres périodes de détention, le produit évolue selon le scénario intermédiaire."
+    },
+    {
+      "query_id": "21dcf241-4e09-427a-a2ef-792bf83c270b",
+      "f1": 0.8506203889846802,
+      "predicted": "En fonction des documents fournis, voici les coûts ponctuels à l'entrée ou à la sortie pour chaque produit :\n\n* [1] upporter : \n  - Coût d'entrée : 0 ...",
+      "expected": "{'Coûts d’entrée': 'Nous ne facturons pas de coûts d’entrée. Jusqu’à 0 USD', 'Coûts de sortie': 'Nous ne facturons pas de coûts de sortie pour ce prod..."
+    },
+    {
+      "query_id": "043be5f2-c49e-4939-81b9-70be39aac328",
+      "f1": 0.8684110045433044,
+      "predicted": "Voici les coûts récurrents prélevés chaque année pour chaque produit :\n\n[1] \n- Frais de gestion et autres frais administratifs ou d’exploitation : 0,3...",
+      "expected": "{'Frais de gestion et autres frais administratifs ou d’exploitation': '0,12 % de la valeur de votre investissement par an. Ce pourcentage se base sur ..."
+    },
+    {
+      "query_id": "25994fe7-2138-4950-a072-8ce4152b326a",
+      "f1": 0.8237966299057007,
+      "predicted": "Il y a 5 documents fournis, mais il n'y a qu'un seul document qui contient les informations sur le pourcentage des frais de gestion et autres frais ad...",
+      "expected": "{'Frais de gestion et autres frais administratifs ou d’exploitation': '0,12 % de la valeur de votre investissement par an. Ce pourcentage se base sur ..."
+    },
+    {
+      "query_id": "e4995254-d094-4629-ac62-3874c410f6c5",
+      "f1": 0.8340453505516052,
+      "predicted": "Selon les documents fournis, les scénarios présentés pour illustrer la performance passée du Fonds sont :\n\n* Scénario défavorable : ce qui pourrait se...",
+      "expected": "Les scénarios défavorable, intermédiaire et favorable sont présentés."
+    },
+    {
+      "query_id": "7fa6c3d0-c70c-4987-998c-63df73f3cf30",
+      "f1": 0.8560618758201599,
+      "predicted": "Selon les documents fournis, ce que l'investisseur obtiendra de ce produit dépend des performances futures du marché. L'évolution future du marché est...",
+      "expected": "Ce que l'investisseur obtiendra dépend des performances futures du marché."
+    },
+    {
+      "query_id": "bcbc6700-b59a-4731-bd1a-16f2ab647fcc",
+      "f1": 0.8559914231300354,
+      "predicted": "Le scénario de tensions montre ce que vous pourriez obtenir dans des situations de marché extrêmes, c'est-à-dire les scénarios défavorable, intermédia...",
+      "expected": "Le scénario de tensions montre ce que l'investisseur pourrait obtenir dans des situations de marché extrêmes."
+    },
+    {
+      "query_id": "77bbbb5a-6b6f-4424-88c5-a7b7db111317",
+      "f1": 0.9561278223991394,
+      "predicted": "La durée du Compartiment décrit dans le Document d'informations clés est illimitée. Cependant, il est précisé que la Société de gestion peut dissoudre...",
+      "expected": "La durée du Compartiment est illimitée. La Société de gestion peut dissoudre le fonds par liquidation ou par fusion avec un autre fonds conformément a..."
+    },
+    {
+      "query_id": "c4f13223-30ea-4849-933a-d2fd4f5101ad",
+      "f1": 0.8170400261878967,
+      "predicted": "Pour trouver les informations complémentaires sur un contrat d'assurance vie ou de capitalisation qui ne sont pas incluses dans le document d'informat...",
+      "expected": "Dans le document d'informations clés de ce contrat remis par l'assureur, le courtier ou tout autre intermédiaire d'assurance conformément à son obliga..."
+    },
+    {
+      "query_id": "f4f9927f-aca0-4627-a212-b4d37291ce08",
+      "f1": 0.9039974808692932,
+      "predicted": "Selon les documents fournis, vous pouvez télécharger les performances passées du Compartiment au cours des 10 dernières années sur le site Internet : ...",
+      "expected": "Sur le site www.amundi.fr, en téléchargeant les performances passées du compartiment au cours des 10 dernières années."
+    },
+    {
+      "query_id": "06642334-e4ce-4085-9623-a509d2cd78c4",
+      "f1": 0.873115599155426,
+      "predicted": "Selon le document [1], vous pouvez trouver les scénarios de performance précédents mis à jour chaque mois sur le site web d'Amundi : www.amundi.fr.\n\nD...",
+      "expected": "Sur le site www.amundi.fr, en consultant les scénarios de performance précédents mis à jour chaque mois."
+    },
+    {
+      "query_id": "e01b1100-d445-45bb-a980-26f0a549f097",
+      "f1": 0.838062584400177,
+      "predicted": "Selon les documents fournis, les coûts de transaction liés au marché primaire sont les suivants :\n\n* 2,69 USD (coût de transaction pour le produit [1]...",
+      "expected": "Les Participants autorisés qui négocient directement avec le Fonds paieront les coûts de transaction liés au marché primaire."
+    },
+    {
+      "query_id": "6c8a8140-4ec0-4dec-a3d7-f251cc8feba2",
+      "f1": 0.8897771239280701,
+      "predicted": "La période de détention recommandée pour ce produit est de 5 ans, comme indiqué dans les documents fournis.",
+      "expected": "La période de détention recommandée est de 5 ans, basée sur l'évaluation des caractéristiques de risque et de rémunération ainsi que des coûts du Comp..."
+    },
+    {
+      "query_id": "93a2832d-c650-4fc9-a92d-c29933875816",
+      "f1": 0.8296377062797546,
+      "predicted": "En analysant les documents fournis, il est possible de déduire que ce produit d'investissement est conçu pour un type d'investissement appelé \"Compart...",
+      "expected": "Ce produit est conçu pour un investissement à long terme."
+    },
+    {
+      "query_id": "58e732e9-ea4a-4c98-b0ef-f9d0d80ee8e2",
+      "f1": 0.8217765092849731,
+      "predicted": "Le Compartiment est classé dans la catégorie 5 en raison des risques associés à son investissement. Selon les documents fournis, le Compartiment est u...",
+      "expected": "La catégorie 5 est attribuée car la Valeur liquidative a enregistré des fluctuations de moyenne à forte amplitude par le passé, ce qui est cohérent av..."
+    },
+    {
+      "query_id": "51092e4b-8040-4abd-b266-696d23c067bb",
+      "f1": 0.8363773226737976,
+      "predicted": "Selon les documents fournis, voici les autres risques importants auxquels le Compartiment est exposé :\n\n1. **Risque lié aux instruments financiers dér...",
+      "expected": "Le Compartiment est exposé aux Risques d’investissement ainsi qu’aux Autres risques liés découlant des techniques et des titres auxquels il recourt po..."
+    },
+    {
+      "query_id": "84f6c966-c208-441e-80fb-3e5cb7c6811a",
+      "f1": 0.8286295533180237,
+      "predicted": "En fonction des documents fournis, voici les recommandations pour les investisseurs :\n\n1. **Période de détention** : Il est recommandé de conserver l'...",
+      "expected": "Il est recommandé aux investisseurs de lire la section 'metadata' pour obtenir plus d'informations."
+    },
+    {
+      "query_id": "ac76fa7d-cf04-485c-8023-dd3048c0f69a",
+      "f1": 0.8199408650398254,
+      "predicted": "Selon les documents fournis, vous pouvez trouver plus d'informations sur la composition de l'indice et ses règles de fonctionnement :\n\n* Sur le site I...",
+      "expected": "Dans le prospectus et à l'adresse msci.com"
+    },
+    {
+      "query_id": "cbd8bf0b-abaf-4051-a58f-954d6cd406bd",
+      "f1": 0.9210389852523804,
+      "predicted": "Selon les documents fournis, l'exposition à l'Indice sera atteinte par le biais d'une réplication directe, principalement en investissant directement ...",
+      "expected": "Par le biais d'une Réplication directe, principalement en investissant directement dans des valeurs mobilières et/ou d'autres actifs éligibles représe..."
+    },
+    {
+      "query_id": "576f5da2-2485-41b9-b51d-c20de0646e13",
+      "f1": 0.8452655076980591,
+      "predicted": "Selon les documents fournis, voici comment le Gestionnaire d'investissement peut générer des revenus supplémentaires pour compenser ses coûts :\n\n1. Ut...",
+      "expected": "En utilisant des instruments dérivés afin de gérer les flux entrants et sortants, et également si cela permet une meilleure exposition à un composant ..."
+    },
+    {
+      "query_id": "f11a61db-cb42-4407-b3e8-07d466fa3890",
+      "f1": 0.8829953074455261,
+      "predicted": "L'entité chargée du contrôle d'Amundi Luxembourg S.A. en ce qui concerne les Document d’informations clés est la Commission de surveillance du secteur...",
+      "expected": "Commission de surveillance du secteur financier (CSSF)"
+    },
+    {
+      "query_id": "7a28ee5f-dbfa-4fb0-b9cc-a47400acedb8",
+      "f1": 0.792826235294342,
+      "predicted": "Selon les documents fournis, le risque important pour l'OPCVM non pris en compte dans cet indicateur est le risque de liquidité. Ce risque représente ...",
+      "expected": "Risque de crédit"
+    },
+    {
+      "query_id": "3a878e17-a497-482e-b0f4-84b0b3ec9950",
+      "f1": 0.8450666069984436,
+      "predicted": "En fonction des documents fournis, il est possible de conclure les éléments suivants sur le risque de crédit en investissant une part significative de...",
+      "expected": "Nous pouvons dire directement ou indirectement investir une part significative de l'OPCVM dans des instruments du marché obligataire"
+    },
+    {
+      "query_id": "a8dfd54a-22bf-47bb-86e0-3670541ed030",
+      "f1": 0.8489876389503479,
+      "predicted": "Selon les documents fournis, voici ce qui se passe si l'émetteur (Amundi Asset Management) devient insolvable ou rencontre des difficultés économiques...",
+      "expected": "Le détenteur devient insolvable ou rencontre des difficultés économiques ou financières"
+    },
+    {
+      "query_id": "06a4afe5-c4aa-4900-b4c5-550c1092bd5a",
+      "f1": 0.8703065514564514,
+      "predicted": "L'objectif de la stratégie de couverture de change mensuelle utilisée par le Fonds est de réduire l'impact du risque de change contre la devise des co...",
+      "expected": "Réduire l'impact du risque de change contre la devise des constituants de l'Indice de Référence."
+    },
+    {
+      "query_id": "0ba353b2-c375-4076-8bda-3f7b2c289528",
+      "f1": 0.7993361949920654,
+      "predicted": "Selon le document [1], le prospectus et les documents d'information des parts de SOFIDY Sélection 1 | Part P peuvent être trouvés sur le site Internet...",
+      "expected": "Sur le site www.sofidy.com ou en contactant SOFIDY SAS (303, square des Champs Élysées - Évry Courcouronnes - 91026 Évry Cedex / 01.69.87.02.00 / sofi..."
+    },
+    {
+      "query_id": "e465e963-b945-4e67-9a03-d62b7afea30f",
+      "f1": 0.8834583163261414,
+      "predicted": "Selon le document [2], le dépositaire du Compartiment est CACEIS Bank, succursale de Luxembourg.",
+      "expected": "CACEIS Bank, succursale de Luxembourg"
+    },
+    {
+      "query_id": "bef4f790-3fe7-43d8-b358-fedff15b5d59",
+      "f1": 0.806775689125061,
+      "predicted": "Selon le document [4], la Valeur nette des actifs du Compartiment est disponible sur les pages Reuters et Bloomberg du Compartiment, ainsi que sur le ...",
+      "expected": "Sur www.amundi.lu"
+    },
+    {
+      "query_id": "82820efe-72ae-49c2-b50d-9a803d0de72f",
+      "f1": 0.7895717024803162,
+      "predicted": "Selon le document [5], vous pouvez obtenir les informations financières gratuitement en accédant au site Internet de l'AMundi, où vous pourrez télécha...",
+      "expected": "Sur demande auprès de Amundi Luxembourg S.A."
+    },
+    {
+      "query_id": "1686a458-90e5-4574-be50-f69da39a8d80",
+      "f1": 0.8426068425178528,
+      "predicted": "Selon les documents fournis, l'Autorité des marchés financiers (AMF) est chargée du contrôle de Amundi Asset Management en ce qui concerne le document...",
+      "expected": "AMF (Autorité des marchés financiers)"
+    },
+    {
+      "query_id": "c6d46f73-ec1e-4966-b5e1-e02badced8fc",
+      "f1": 0.7804579138755798,
+      "predicted": "La date de publication des documents d'informations clés est le 11/10/2023 pour les produits Amundi MSCI World II UCITS ETF EUR Hedged Dist Un Compart...",
+      "expected": "29/09/2023"
+    },
+    {
+      "query_id": "92f528fc-a5d9-4664-ae15-a5838c4bae8f",
+      "f1": 0.7250295877456665,
+      "predicted": "D'après les documents fournis, il n'est pas possible d'identifier avec précision l'agrémentation de Amundi Asset Management en France, car les informa...",
+      "expected": "n°GP-04000036"
+    },
+    {
+      "query_id": "b548c29d-d52f-4599-bc87-6a1bff1efecc",
+      "f1": 0.8562417030334473,
+      "predicted": "L'objectif de gestion du Fonds décrit dans le document est de répliquer à la fois l'évolution à la hausse et à la baisse de l'indice S&P 500 Net Total...",
+      "expected": "Répliquer l'évolution de l'Indice EURO STOXX 50 Net Return tout en minimisant l'écart de suivi avec cet indice."
+    },
+    {
+      "query_id": "c588eb77-6997-49d9-964b-7f8edb17e6d9",
+      "f1": 0.823354184627533,
+      "predicted": "Les chiffres de performance exprimés en EUR dans le document font référence aux rendements et aux performances financières du fonds. Ils sont générale...",
+      "expected": "Les chiffres de performance, exprimés en EUR, incluent les taxes, frais courants et coûts de transaction au niveau du portefeuille mais pas les frais ..."
+    },
+    {
+      "query_id": "8bd43ce9-9136-4902-b834-842444377eaa",
+      "f1": 0.8714087009429932,
+      "predicted": "L'absence d'indication relative à la performance passée dans un document peut signifier plusieurs choses :\n\n1. **Les données disponibles pour l'année ...",
+      "expected": "L'absence d'indication relative à la performance passée signifie que les données disponibles pour l'année concernée étaient insuffisantes pour fournir..."
+    },
+    {
+      "query_id": "94434fe5-55da-40ea-a39a-65804ad34c0a",
+      "f1": 0.8862667083740234,
+      "predicted": "La date de lancement du Compartiment mentionné dans le document est :\n\n* Le 01/09/1999 (Compartiment lancé)\n\nEt la date de lancement de la Classe d'Ac...",
+      "expected": "La date de lancement du Compartiment est 1998 et la date de lancement de la Classe d'Actions est 2001."
+    },
+    {
+      "query_id": "809e7db2-0157-47f6-9671-ebd315029e30",
+      "f1": 0.8044958114624023,
+      "predicted": "En fonction des documents fournis, il est possible de déduire les risques associés à ce produit suivants :\n\n1. Risque de liquidité : Le risque de liqu...",
+      "expected": "4 sur 7, une catégorie de risque moyenne"
+    },
+    {
+      "query_id": "777af27e-1c3d-468c-905d-993671bf0034",
+      "f1": 0.7701999545097351,
+      "predicted": "Selon les documents fournis, l'indicateur de risque est calculé en fonction de la durée de détention du produit. Les documents mentionnent que l'indic...",
+      "expected": "5 ans"
+    },
+    {
+      "query_id": "7f573b28-9f80-4854-a726-fbc5ff2f55d3",
+      "f1": 0.8691616058349609,
+      "predicted": "Selon le document [1], le risque supplémentaire mentionné est le \"risque de liquidité du marché\". Ce risque peut accentuer la variation des performanc...",
+      "expected": "Le risque de liquidité du marché peut accentuer la variation des performances du produit"
+    },
+    {
+      "query_id": "5cf13f92-24a5-4d9e-8e3f-6f86a5c90c04",
+      "f1": 0.7917220592498779,
+      "predicted": "Selon les documents fournis, le fonds Federal Indiciel Japon est classifié comme un fonds de classification « Actions internationales », éligible au P...",
+      "expected": "Actions internationales"
+    },
+    {
+      "query_id": "98d6c37c-6c04-4296-8c21-dd31f9dcde4c",
+      "f1": 0.8339405655860901,
+      "predicted": "Selon les documents fournis, le fonds Federal Indiciel Japon est géré par FEDERAL FINANCE GESTION - Groupe CREDIT MUTUEL ARKEA. Il s'agit d'un fonds d...",
+      "expected": "FEDERAL FINANCE GESTION - Groupe CREDIT MUTUEL ARKEA"
+    },
+    {
+      "query_id": "0866f74a-2202-4bdf-b9d7-704f56a99f3f",
+      "f1": 0.8084571957588196,
+      "predicted": "L'obligation légale qui justifie la fourniture de ce document aux investisseurs est l'article L. 214-1 du Code monétaire et financier, qui oblige les ...",
+      "expected": "Aider à comprendre en quoi consiste un investissement dans ce fonds et quels risques y sont associés"
+    },
+    {
+      "query_id": "04dedf6c-f29d-4fb9-9306-f4bb6bf79c7f",
+      "f1": 0.8042107820510864,
+      "predicted": "En fonction des documents fournis, il semble que le type d'investisseurs visé par cette partie de fonds est :\n\n* Les investisseurs de détail qui ont u...",
+      "expected": "Tout souscripteur, à l'exception des 'U.S. Persons' ou assimilés."
+    },
+    {
+      "query_id": "ef82b5b2-b947-40c6-9e49-58623fa39a9d",
+      "f1": 0.813520073890686,
+      "predicted": "Selon les documents fournis, il n'y a pas de recommandation spécifique concernant ce Fonds Commun de Placement (FCP) en général. Cependant, il y a que...",
+      "expected": "Ce FCP pourrait ne pas convenir aux investisseurs qui prévoient de retirer leur apport dans les 5 ans."
+    },
+    {
+      "query_id": "8f6116fe-f3aa-4e39-8d1d-5ed1eec47bcc",
+      "f1": 0.8072361946105957,
+      "predicted": "Selon les documents fournis, les investisseurs peuvent obtenir plus d'informations sur ce fonds en se rendant au siège social du fonds, situé 15, aven...",
+      "expected": "Auprès de la Société Générale, 29 boulevard Haussmann, 75009 Paris, gratuitement sur demande."
+    },
+    {
+      "query_id": "85d02ea5-f302-47c6-87e2-cd4209ecfc04",
+      "f1": 0.8530588150024414,
+      "predicted": "La politique de distribution du support d'investissement en question est la suivante :\n\n* Les revenus de l'investissement sont réinvestis dans l'actio...",
+      "expected": "Les revenus de l'investissement sont réinvestis, il s'agit d'une catégorie d'actions de non-distribution."
+    },
+    {
+      "query_id": "13a53903-91ea-48d8-bfb3-92d5b0663be0",
+      "f1": 0.8578744530677795,
+      "predicted": "Selon les documents fournis, seuls les participants autorisés, tels que des institutions financières sélectionnées, peuvent négocier des actions direc...",
+      "expected": "Seuls les participants autorisés, par exemple des institutions financières sélectionnées, peuvent le faire."
+    },
+    {
+      "query_id": "62c9cdc9-a9c6-4b6c-b352-726f876b0507",
+      "f1": 0.8422999978065491,
+      "predicted": "Pour trouver de plus amples informations sur le Compartiment, y compris le prospectus et les rapports, vous pouvez consulter le site Internet de Amund...",
+      "expected": "Vous pouvez obtenir ces informations dans le prospectus d'Amundi Index Solutions."
+    },
+    {
+      "query_id": "10e08cf9-1f30-4883-b553-2db618444a72",
+      "f1": 0.8930553793907166,
+      "predicted": "Selon les documents fournis, les informations incluses dans les performances passées du Federal Indiciel Japon (Part P) sont les suivantes :\n\n* Les pe...",
+      "expected": "Les performances passées incluent les frais courants mais ne prennent pas en compte l’impact pour l’investisseur d’éventuelles commissions de souscrip..."
+    },
+    {
+      "query_id": "94bfb254-92be-4c16-9dec-20f192d23e16",
+      "f1": 0.8824500441551208,
+      "predicted": "La devise du portefeuille de l'OPCVM Federal Indiciel Japon (Part P) est l'Euro, comme indiqué dans le document [1] et [2].",
+      "expected": "La devise du portefeuille est l’Euro."
+    },
+    {
+      "query_id": "d8e64b98-6eab-4f86-8471-7e5c0ff34d3c",
+      "f1": 0.9160258173942566,
+      "predicted": "La date de création de l'OPCVM Federal Indiciel Japon (Part P) est le 27 août 2002.",
+      "expected": "La date de création de l’OPCVM est le 27/08/2002."
+    },
+    {
+      "query_id": "80e598be-00b3-4dac-89f7-bfd6ce62a6e4",
+      "f1": 0.7920645475387573,
+      "predicted": "Pour répondre à votre question, je vais analyser les documents fournis pour déterminer l'incidence des coûts annuels si vous sortez après 5 ans.\n\nLes ...",
+      "expected": "2.41%"
+    },
+    {
+      "query_id": "9ca617cd-657a-4fc9-9bda-6cdee1f236af",
+      "f1": 0.7800793647766113,
+      "predicted": "Pour déterminer le montant des coûts totaux si vous sortez après 1 an, nous devons analyser les différents scénarios présentés dans les documents.\n\nSe...",
+      "expected": "314 €"
+    },
+    {
+      "query_id": "a9598e59-f4c0-4865-8e68-c709792310ed",
+      "f1": 0.7984883785247803,
+      "predicted": "Pour répondre à votre question, je vais analyser les documents fournis et identifier le rendement moyen par an avant déduction des coûts si vous sorte...",
+      "expected": "4.26%"
+    },
+    {
+      "query_id": "0c49d367-8ac5-4000-98b6-c07e13eb35d0",
+      "f1": 0.8655453324317932,
+      "predicted": "L'objectif du document d'informations clés est de fournir des informations essentielles sur le produit d'investissement, notamment les risques, coûts,...",
+      "expected": "Le présent document contient des informations essentielles sur le produit d’investissement. Il ne s’agit pas d’un document à caractère commercial."
+    },
+    {
+      "query_id": "c3b20898-fcfc-40bb-8018-4654857e944e",
+      "f1": 0.8141764402389526,
+      "predicted": "Selon le document [5], le type d'OPC (Organisme de Placement Collectif en Valeurs Mobilières) dans lequel le fonds investit est un OPCVM (Organisme de...",
+      "expected": "Le fonds investit uniquement dans des OPC internes, c'est-à-dire gérés par une société de gestion du Groupe Amundi."
+    },
+    {
+      "query_id": "94b8fb59-d394-41d4-b505-d0707513c6d5",
+      "f1": 0.7936258316040039,
+      "predicted": "Selon les documents fournis, les coûts accessoires prélevés sous certaines conditions spécifiques sont les suivants :\n\n* Marché secondaire : \n  + Frai...",
+      "expected": "Commissions liées aux résultats"
+    },
+    {
+      "query_id": "78e7ba41-d3cb-43ae-9ed0-d8ab494e7bd3",
+      "f1": 0.8031917810440063,
+      "predicted": "Selon les documents fournis, les investisseurs peuvent supporter les frais suivants lors de transactions en bourse sur le marché secondaire :\n\n* Commi...",
+      "expected": "Frais de courtage et/ou de transaction"
+    },
+    {
+      "query_id": "91dfefbe-6d03-4ba8-b88b-dc6e766d0adf",
+      "f1": 0.796701967716217,
+      "predicted": "Selon les documents fournis, les investisseurs paieront des frais de courtage et/ou de transaction concernant leurs transactions en bourse, mais ces f...",
+      "expected": "Les investisseurs"
+    },
+    {
+      "query_id": "6331f32e-6d7d-42fb-81d8-0523f0a01d5a",
+      "f1": 0.7954456210136414,
+      "predicted": "D'après le document [1], la composition mise à jour des participations du Fonds est disponible sur le site web : www.amundietf.com.\n\nC'est également i...",
+      "expected": "Sur www.lyxoretf.com"
+    },
+    {
+      "query_id": "5aefe865-260c-403a-9b9d-6d5a4ca24a7b",
+      "f1": 0.8346791863441467,
+      "predicted": "Selon les documents fournis, la valeur nette indicative de l'actif du Fonds peut être consultée sur :\n\n* Les pages Reuters et Bloomberg du Fonds\n* Les...",
+      "expected": "Sur les pages Reuters et Bloomberg du Fonds, et éventuellement sur les sites des bourses où le Fonds est coté"
+    },
+    {
+      "query_id": "80bb325b-2fec-4c94-9f6b-f59ec9f3f35d",
+      "f1": 0.8167688846588135,
+      "predicted": "En analysant les documents fournis, il est possible de déduire que ce produit cible principalement les investisseurs qui cherchent à diversifier leur ...",
+      "expected": "Investisseur de détail ayant une connaissance de base et une expérience limitée ou inexistante en matière d'investissement dans des fonds, cherchant à..."
+    },
+    {
+      "query_id": "0e37e70c-d3b9-498f-9d02-7617c0b725fb",
+      "f1": 0.7806282043457031,
+      "predicted": "Selon le document [4], la durée de placement recommandée est supérieure à 5 ans. Cependant, il est précisé que les actions du Compartiment sont cotées...",
+      "expected": "5 ans ou plus"
+    },
+    {
+      "query_id": "0625f195-370e-4730-b778-eb64616db182",
+      "f1": 0.7799540758132935,
+      "predicted": "Selon les documents fournis, le montant de l'investissement pour l'AMUNDI MSCI EM ASIA UCITS ETF - USD est de 10 000 USD.\n\nCependant, il convient de n...",
+      "expected": "10 000 USD"
+    },
+    {
+      "query_id": "6f675cb3-0e0f-44b1-9939-b00368b98a48",
+      "f1": 0.8830136656761169,
+      "predicted": "Selon le site Internet www.amundi.lu, voici les informations que je peux trouver :\n\n1. Des informations générales sur la société et ses produits.\n2. U...",
+      "expected": "Vous pouvez trouver le prospectus, les statuts, les documents d’informations clés pour l’investisseur, les avis aux investisseurs, les rapports financ..."
+    },
+    {
+      "query_id": "f9c45fca-115a-4e01-a4f7-3d73e3eae7dc",
+      "f1": 0.8453085422515869,
+      "predicted": "Selon les documents fournis, il semble que le calendrier des ordres pour les rachats d'actions soit le suivant :\n\n* Pour Amundi Index Solutions et AMU...",
+      "expected": "Avant 17h00, heure de Luxembourg, au plus tard un Jour ouvrable avant le Jour d’évaluation."
+    },
+    {
+      "query_id": "26d1b7bd-0f9f-45f0-aef9-22bb28d211a7",
+      "f1": 0.8291182518005371,
+      "predicted": "Selon les documents fournis, il n'y a pas d'informations précises sur la performance passée du Fonds, mais plutôt des indications générales :\n\n* Dans ...",
+      "expected": "Les données sont insuffisantes pour fournir une performance passée."
+    },
+    {
+      "query_id": "86c0eb06-cd85-4f8a-bc31-8d361b5f3541",
+      "f1": 0.8702859282493591,
+      "predicted": "Les informations présentées dans les tableaux concernant les coûts de l'investissement sont les suivantes :\n\n* Les montants prélevés sur l'investissem...",
+      "expected": "Les montants prélevés sur l'investissement pour couvrir les différents types de coûts, basés sur un exemple de montant d'investissement et des différe..."
+    },
+    {
+      "query_id": "3fbbd208-001b-44ac-aba5-ce8023ed67ed",
+      "f1": 0.8567125201225281,
+      "predicted": "Selon les documents fournis, il est possible que la personne qui vous vend ce produit ou qui vous fournit des conseils à son sujet vous demande de pay...",
+      "expected": "La personne qui vous vend le produit ou qui vous fournit des conseils à son sujet."
+    },
+    {
+      "query_id": "8c85e6b7-4a23-40f3-9cd0-ad5c7cb620fe",
+      "f1": 0.8303444981575012,
+      "predicted": "Selon les documents fournis, les montants prélevés sur l'investissement pour couvrir les différents types de coûts dépendent du montant que vous inves...",
+      "expected": "Les montants dépendent du montant investi et de la durée de détention du produit."
+    }
+  ]
+}

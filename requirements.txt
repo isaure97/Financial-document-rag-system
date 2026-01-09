@@ -1,0 +1,40 @@
+# PDF parsing
+pdfplumber
+PyPDF2
+pycryptodome
+
+# Sentence embeddings
+sentence-transformers
+torch
+transformers
+accelerate
+
+# Vector database
+chromadb
+
+# Utilities
+tqdm
+matplotlib
+
+# LangChain - Core
+langchain==0.1.0
+langchain-core==0.1.10
+langchain-community==0.0.13
+
+# Datasets & FAISS
+datasets
+faiss-cpu
+
+# LLM
+ollama
+
+# Évaluation RAG
+bert-score
+
+# Tests
+pytest>=7.4.0
+pytest-cov>=4.1.0
+pytest-mock>=3.11.0
+
+# Interface
+streamlit>=1.29.0
